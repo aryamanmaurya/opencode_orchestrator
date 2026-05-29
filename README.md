@@ -1,4 +1,4 @@
-# 🧠 OpenCode Orchestrator
+# 🧠 OpenCode Orchestrator [Just worked extraordinary for me.]
 
 A **TDD (Test-Driven Development) workflow system** powered by specialized AI agents in [opencode](https://opencode.ai). This project defines a multi-agent architecture where each agent has a distinct role in the software development lifecycle — from planning to validation.
 
@@ -19,7 +19,7 @@ The system uses four specialized agents working in sequence:
       └────────────────────┴────────────────────┴────────────────────┘
 ```
 
-### Agents [when i used my opencode agent, it just works extraordinary for me.]
+### Agents
 
 | Agent | Mode | Description | Edit Permission |
 |-------|------|-------------|----------------|

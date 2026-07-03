@@ -1,4 +1,6 @@
-# OpenCode Orchestrator  # Idea from following video: https://www.youtube.com/watch?v=ow1we5PzK-o 
+# OpenCode Orchestrator  
+# Idea from following video: 
+https://www.youtube.com/watch?v=ow1we5PzK-o 
 
 A **TDD workflow system** powered by specialized AI agents in [opencode](https://opencode.ai).
 

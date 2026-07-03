@@ -1,6 +1,9 @@
-# 🧠 OpenCode Orchestrator [Just worked extraordinary for me.]
+# OpenCode Orchestrator  # Idea from following video: https://www.youtube.com/watch?v=ow1we5PzK-o 
 
-A **TDD (Test-Driven Development) workflow system** powered by specialized AI agents in [opencode](https://opencode.ai). This project defines a multi-agent architecture where each agent has a distinct role in the software development lifecycle — from planning to validation.
+A **TDD workflow system** powered by specialized AI agents in [opencode](https://opencode.ai).
+
+As a codebase grows, it becomes hard for AI agents to keep context across sessions. To solve this, each worker agent writes a work report at the end of every phase. These reports persist on disk as a durable record of progress, making the system well-suited for long-running, large-scale projects.
+
 
 ## Architecture
 
